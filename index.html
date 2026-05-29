@@ -1,0 +1,864 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="shortcut icon" href="/favicon.jpg" type="image/x-icon">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-commerce</title>
+    <link rel="stylesheet" href="/bootstrap-5.0.2-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+      *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+        body{
+            background-color: rgb(230, 213, 213);
+        }
+        .img{
+            width: 100%;
+        }
+        .carousel-inner{
+          height: 80vh;
+          width: 100%;
+          position: relative;
+        }
+        i{
+            color: rgb(178, 178, 14);
+        }
+        .card{
+            background-color: rgb(191, 190, 206);
+            text-align: center;
+        }
+        .btn{
+            background-color: black;
+            border: 2px solid black;
+        }
+        .caraCard{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+        }
+        .imageFrint{
+            width: 100%; height: 620px; overflow: hidden;
+        }
+        .SecondImage{
+             width: 100%; overflow: hidden;
+        }
+        .product{
+            text-align: center; font-size: 65px;
+        }
+        .footer{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+
+
+        @media screen and (max-width:650px){
+            .imageFrint{
+             height: 400px;
+        } 
+        .SecondImage{
+            height: 350px; width: 100%; overflow: hidden;
+        }
+        .product{
+             font-size: 50px;
+        }
+        .footer div{
+          margin-top: 20px;
+        }
+        .img3{
+          height: 350px;
+        }
+        }
+
+        @media screen and (max-width:380px){
+            .imageFrint{
+             height: 250px;
+        } 
+            .imageFrint img{
+             height: 250px;
+        } 
+        .SecondImage{
+            height: 300px; width: auto;
+        }
+        .SecondImage img{
+            height: 300px; width: auto;
+        }
+        .footer div{
+          margin-top: 20px;
+        }
+        .img3{
+          height: 250px;
+        }
+        }
+        
+    </style>
+</head>
+<body>
+    
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#"><span style="color: crimson; font-size: 34px;">E</span>-commerce</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#shirt">Mens</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  Services
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                  <li><a class="dropdown-item" href="#sneakers">Men Sneakers</a></li>
+                  <li><a class="dropdown-item" href="#smartwatch">Men Smart Watch</a></li>
+                  <li><a class="dropdown-item" href="#shirt">Men Shirt and Jeans</a></li>
+                  <li><a class="dropdown-item" href="#t-shirt">Boy T-shirt and Jeans</a></li>
+                </ul>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#contect">Contect</a>
+              </li>
+            </ul>
+            <form class="d-flex">
+              <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+              <button class="btn btn-light bg-light" type="submit">Search</button>
+            </form>
+          </div>
+        </div>
+      </nav>
+
+      <div id="carouselExampleInterval" class="carousel slide carousel-fade" data-bs-ride="carousel">
+        <div class="carousel-inner" >
+            <div class="carousel-item active" data-bs-interval="2000">
+                <img src="/images/banner1.jpg" class="d-block w-100" alt="...">
+                <div class="carousel-caption d-none d-md-block position-absolute bottom-50">
+                    <h5 style="font-size: 85px;">First slide label</h5>
+                    <p style="font-size: 34px;">Some representative placeholder content for the third slide.</p>
+                </div>
+            </div>
+            <div class="carousel-item" data-bs-interval="2000">
+                <img src="/images/banner2.jpg" class="d-block w-100" alt="...">
+                <div class="carousel-caption d-none d-md-block position-absolute bottom-50">
+                    <h5 style="font-size: 85px;">Second slide label</h5>
+                    <p style="font-size: 34px;">Some representative placeholder content for the third slide.</p>
+                </div>
+            </div>
+            <div class="carousel-item" data-bs-interval="2000">
+                <img src="/images/banner5.jpg" class="d-block w-100" alt="...">
+                <div class="carousel-caption d-none d-md-block position-absolute bottom-50">
+                    <h5 style="font-size: 85px;">Third slide label</h5>
+                    <p style="font-size: 34px;">Some representative placeholder content for the third slide.</p>
+                </div>
+            </div>
+            <div class="carousel-item" data-bs-interval="2000">
+                <img src="/images/banner4.jpg" class="d-block w-100" alt="...">
+                <div class="carousel-caption d-none d-md-block position-absolute bottom-50">
+                    <h5 style="font-size: 85px;">Forth slide label</h5>
+                    <p style="font-size: 34px;">Some representative placeholder content for the third slide.</p>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleInterval"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleInterval"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+
+</div>
+
+      <br>
+
+
+<div id="sneakers">
+        <h1 class="product">Shoes</h1><br>
+<div class="caraCard" style="gap: 20px;">
+      <div class="card" style="width: 18rem;">
+        <img src="https://img.freepik.com/free-photo/fashion-shoes-sneakers_1203-7528.jpg?w=996&t=st=1691410071~exp=1691410671~hmac=1410e3e5c076e02adb04e76c7bcb4a566c9d26067dbd41dcd6bdef836ad38109" class="card-img-top" alt="..."">
+        <div class="card-body">
+          <h5 class="card-title">fashion sneakers</h5>
+          <p class="card-text">Some quick example </p>
+          <p>$300.00</p>
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half"></i><br><br>
+          <button type="button" class="btn btn-dark bg-dark" data-bs-toggle="modal" data-bs-target="#staticBackdrop">
+            Add to Card
+          </button>
+          
+          <div class="modal fade" id="staticBackdrop" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+            <div class="modal-dialog">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h5 class="modal-title" id="staticBackdropLabel">Men's fashion sneakers</h5>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                  <img src="https://img.freepik.com/free-photo/fashion-shoes-sneakers_1203-7528.jpg?w=996&t=st=1691410071~exp=1691410671~hmac=1410e3e5c076e02adb04e76c7bcb4a566c9d26067dbd41dcd6bdef836ad38109" class="card-img-top" alt="...">
+          
+                  <br>
+                  <h5 class="card-title">fashion sneakers</h5>
+                  <br>
+                  <p class="card-text">Some quick example </p>
+                  <p>$300.00</p>
+                  <br>
+                  <a href="" class="btn btn-success bg-success">Add To Card</a>
+          
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+      
+
+      <div class="card" style="width: 18rem;">
+        <img src="https://img.freepik.com/free-photo/white-high-top-sneakers-unisex-footwear-fashion_53876-106036.jpg?w=996&t=st=1691411636~exp=1691412236~hmac=e820af85704f481c683456ab81c09eaee15d5dd781eed6dc289738a292817028" class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title">White sneakers</h5>
+          <p class="card-text">Some quick example </p>
+          <p>$450.00</p>
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half"></i><br><br>
+          <button type="button" class="btn btn-dark" data-bs-toggle="modal" data-bs-target="#staticBackdrop2">
+            Add to Card
+          </button>
+          
+          <div class="modal fade" id="staticBackdrop2" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+            <div class="modal-dialog">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h5 class="modal-title" id="staticBackdropLabel">Men's fashion sneakers</h5>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                  <img src="https://img.freepik.com/free-photo/white-high-top-sneakers-unisex-footwear-fashion_53876-106036.jpg?w=996&t=st=1691411636~exp=1691412236~hmac=e820af85704f481c683456ab81c09eaee15d5dd781eed6dc289738a292817028" class="card-img-top" alt="...">
+          
+                  <br>
+                  <br>
+                  <h5 class="card-title">fashion sneakers</h5>
+                  <br>
+                  <p class="card-text">Some quick example </p>
+                  <p>$450.00</p>
+                  <br>
+                  <a href="" class="btn btn-success bg-success">Add To Card</a>
+          
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" style="width: 18rem;">
+        <img src="https://img.freepik.com/premium-photo/male-legs-wearing-sneakers-blue-wall-sport-shoes-training-gym-man-running-sneakers-near-color-wall-close-up_179369-790.jpg?w=996" class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title">Tranding sneakers</h5>
+          <p class="card-text">Some quick example </p>
+          <p>$200.00</p>
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half"></i><br><br>
+                    
+<button type="button" class="btn btn-dark" data-bs-toggle="modal" data-bs-target="#staticBackdrop21">
+  Add to Card
+</button>
+
+<div class="modal fade" id="staticBackdrop21" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="staticBackdropLabel">Men's fashion sneakers</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <img src="https://img.freepik.com/premium-photo/male-legs-wearing-sneakers-blue-wall-sport-shoes-training-gym-man-running-sneakers-near-color-wall-close-up_179369-790.jpg?w=996" class="card-img-top" alt="...">
+
+        <br>
+        <br>
+        <h5 class="card-title">fashion sneakers</h5>
+        <br>
+        <p class="card-text">Some quick example </p>
+        <p>$200.00</p>
+        <br>
+        <a href="" class="btn btn-success bg-success">Add To Card</a>
+
+      </div>
+    </div>
+  </div>
+</div>
+        </div>
+      </div>
+
+      <div class="card" style="width: 18rem;">
+        <img src="https://img.freepik.com/free-photo/shoes_1203-8153.jpg?w=996&t=st=1691411699~exp=1691412299~hmac=807eb8af23969ff499b89713148983e471f7fd318e3be2cbf0d2f2dfe4b50956" class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title">fashion sneakers</h5>
+          <p class="card-text">Some quick example </p>
+          <p>$150.00</p>
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half"></i><br><br>
+
+<button type="button" class="btn btn-dark bg-dark" data-bs-toggle="modal" data-bs-target="#staticBackdrop1">
+  Add to Card
+</button>
+
+<div class="modal fade" id="staticBackdrop1" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="staticBackdropLabel">Men's fashion sneakers</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <img src="https://img.freepik.com/free-photo/shoes_1203-8153.jpg?w=996&t=st=1691411699~exp=1691412299~hmac=807eb8af23969ff499b89713148983e471f7fd318e3be2cbf0d2f2dfe4b50956" class="card-img-top" alt="...">
+
+        <br>
+        <h5 class="card-title">fashion sneakers</h5>
+        <br>
+        <p class="card-text">Some quick example </p>
+        <p>$150.00</p>
+        <br>
+        <a href="" class="btn btn-success bg-success">Add To Card</a>
+
+      </div>
+    </div>
+  </div>
+</div>
+        </div>
+      </div>
+
+      </div>
+
+</div>
+
+
+<!-- Men's Clothes  -->
+<br>
+<br>
+     
+<div id="shirt">
+    <h1 class="product"">Men's Shirt</h1><br>
+  
+<div class="caraCard" style="gap: 20px;">
+  <div class="card" style="width: 18rem;">
+    <img src="https://img.freepik.com/free-photo/portrait-happy-successful-man-dressed-white-shirt_171337-17447.jpg?w=996&t=st=1691411310~exp=1691411910~hmac=d2df6e7a60d5454c71bf1b81d91bc8fcc44558c3870778e71f316c62dc5d4822 " class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title">white shirt and gray trousers</h5>
+      <p class="card-text">Some quick example</p>
+      <p>$200.00</p>
+      <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half"></i><br><br>
+      <button type="button" class="btn btn-dark" data-bs-toggle="modal" data-bs-target="#staticBackdrop25">
+        Add to Card
+      </button>
+      
+      <div class="modal fade" id="staticBackdrop25" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title" id="staticBackdropLabel">Men's fashion Clothes</h5>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <img src="https://img.freepik.com/free-photo/portrait-happy-successful-man-dressed-white-shirt_171337-17447.jpg?w=996&t=st=1691411310~exp=1691411910~hmac=d2df6e7a60d5454c71bf1b81d91bc8fcc44558c3870778e71f316c62dc5d4822 " class="card-img-top" alt="...">
+      
+              <br>
+              <br>
+              <h5 class="card-title">white shirt and gray trousers</h5>
+              <p class="card-text">Some quick example</p>
+              <p>$200.00</p>
+              <br>
+              <a href="" class="btn btn-success bg-success">Add To Card</a>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <div class="card" style="width: 18rem;">
+    <img src="https://img.freepik.com/free-photo/bearded-man-park_1303-9371.jpg?w=996&t=st=1691411338~exp=1691411938~hmac=4fbdb694e6b98e5c11b4386b3b8a5515b2df6facfa706b5ab7263b5a83ce1877" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title">Black shirt and black jeans</h5>
+      <p class="card-text">Some quick example </p>
+      <p>$350.00</p>
+      <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half"></i><br><br>
+      <button type="button" class="btn btn-dark" data-bs-toggle="modal" data-bs-target="#staticBackdrop24">
+        Add to Card
+      </button>
+      
+      <div class="modal fade" id="staticBackdrop24" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title" id="staticBackdropLabel">Men's fashion Clothes</h5>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <img src="https://img.freepik.com/free-photo/bearded-man-park_1303-9371.jpg?w=996&t=st=1691411338~exp=1691411938~hmac=4fbdb694e6b98e5c11b4386b3b8a5515b2df6facfa706b5ab7263b5a83ce1877" class="card-img-top" alt="...">
+      
+              <br>
+              <br>
+              <h5 class="card-title">Black shirt and black jeans</h5>
+              <p class="card-text">Some quick example </p>
+              <p>$350.00</p>
+              <br>
+              <a href="" class="btn btn-success bg-success">Add To Card</a>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="card" style="width: 18rem;">
+    <img src="https://img.freepik.com/free-photo/serious-concentrated-young-man-standing-isolated_171337-4412.jpg?w=996&t=st=1691411179~exp=1691411779~hmac=24ca462d8c6b4551e1d4735ed3bebc90a6fc37d356f8edb78e779dae75b14785" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title">Black shirt and white jeans</h5>
+      <p class="card-text">Some quick example </p>
+      <p>$150.00</p>
+      <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half"></i><br><br>
+      <button type="button" class="btn btn-dark" data-bs-toggle="modal" data-bs-target="#staticBackdrop23">
+        Add to Card
+      </button>
+      
+      <div class="modal fade" id="staticBackdrop23" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title" id="staticBackdropLabel">Men's fashion Clothes</h5>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <img src="https://img.freepik.com/free-photo/serious-concentrated-young-man-standing-isolated_171337-4412.jpg?w=996&t=st=1691411179~exp=1691411779~hmac=24ca462d8c6b4551e1d4735ed3bebc90a6fc37d356f8edb78e779dae75b14785" class="card-img-top" alt="...">
+      
+              <br>
+              <br>
+              <h5 class="card-title">Black shirt and white jeans</h5>
+              <p class="card-text">Some quick example </p>
+              <p>$150.00</p>
+              <br>
+              <a href="" class="btn btn-success bg-success">Add To Card</a>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card" style="width: 18rem;">
+    <img src="https://img.freepik.com/premium-photo/totally-handsome-good-looking-young-man-eyewear-looking-away-while-sitting-against-grey-background_425904-6748.jpg?w=996" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title">White shirt and black trousers</h5>
+      <p class="card-text">Some quick example </p>
+      <p>$250.00</p>
+      <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half"></i><br><br>
+      <button type="button" class="btn btn-dark" data-bs-toggle="modal" data-bs-target="#staticBackdrop22">
+        Add to Card
+      </button>
+      
+      <div class="modal fade" id="staticBackdrop22" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title" id="staticBackdropLabel">Men's fashion Clothes</h5>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <img src="https://img.freepik.com/premium-photo/totally-handsome-good-looking-young-man-eyewear-looking-away-while-sitting-against-grey-background_425904-6748.jpg?w=996" class="card-img-top" alt="...">
+      
+              <br>
+              <br>
+              <h5 class="card-title">White shirt and black trousers</h5>
+              <p class="card-text">Some quick example </p>
+              <p>$250.00</p>
+              <br>
+              <a href="" class="btn btn-success bg-success">Add To Card</a>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+</div>
+
+</div>
+
+<br>
+<br>
+<div class="SecondImage">
+    <img src="/images/Untitled.png" style="width: 100%;">
+</div>
+
+
+
+<!-- Boy's Clothes  -->
+
+<br>
+
+<div id="t-shirt">
+    <h1 class="product">Boy's Shirt</h1><br>
+  
+<div class="caraCard" style="gap: 20px;">
+  <div class="card" style="width: 18rem;">
+    <img src="https://img.freepik.com/free-photo/portrait-cute-little-kid-boy-stylish-jeans-clothes-looking-camera-against-white-studio-wall-kids-fashion-concept_155003-21550.jpg?w=996&t=st=1691430629~exp=1691431229~hmac=c2363b4ff0854c4f5bee729f14faead75f64e177c2875e3e96ece8adcf3348dc " class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title">Jeans Shirt</h5>
+      <p class="card-text">Some quick example</p>
+      <p>$200.00</p>
+      <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half"></i><br><br>
+
+      <button type="button" class="btn btn-dark" data-bs-toggle="modal" data-bs-target="#staticBackdrop31">
+        Add to Card
+      </button>
+      
+      <div class="modal fade" id="staticBackdrop31" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title" id="staticBackdropLabel">Boy's fashion Clothes</h5>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <img src="https://img.freepik.com/free-photo/portrait-cute-little-kid-boy-stylish-jeans-clothes-looking-camera-against-white-studio-wall-kids-fashion-concept_155003-21550.jpg?w=996&t=st=1691430629~exp=1691431229~hmac=c2363b4ff0854c4f5bee729f14faead75f64e177c2875e3e96ece8adcf3348dc" class="card-img-top" alt="...">
+      
+              <br>
+              <br>
+              <h5 class="card-title">Jeans Shirt</h5>
+              <p class="card-text">Some quick example</p>
+              <p>$200.00</p>
+              <br>
+              <a href="" class="btn btn-success bg-success">Add To Card</a>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <div class="card" style="width: 18rem;">
+    <img src="https://img.freepik.com/free-photo/portrait-cute-little-kid-boy-stylish-jeans-clothes-looking-camera-against-white-studio-wall_155003-13446.jpg?w=996&t=st=1691430667~exp=1691431267~hmac=f26f996e937ef1295e21fdc40925baa5c55781065e33bde4ad0043da0aa823a2" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title">Shirt and jeans</h5>
+      <p class="card-text">Some quick example </p>
+      <p>$350.00</p>
+      <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half"></i><br><br>
+      <button type="button" class="btn btn-dark" data-bs-toggle="modal" data-bs-target="#staticBackdrop32">
+        Add to Card
+      </button>
+      
+      <div class="modal fade" id="staticBackdrop32" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title" id="staticBackdropLabel">Boy's fashion Clothes</h5>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <img src="https://img.freepik.com/free-photo/portrait-cute-little-kid-boy-stylish-jeans-clothes-looking-camera-against-white-studio-wall_155003-13446.jpg?w=996&t=st=1691430667~exp=1691431267~hmac=f26f996e937ef1295e21fdc40925baa5c55781065e33bde4ad0043da0aa823a2" class="card-img-top" alt="...">
+      
+              <br>
+              <br>
+              <h5 class="card-title">Shirt and jeans</h5>
+              <p class="card-text">Some quick example </p>
+              <p>$350.00</p>
+              <br>
+              <a href="" class="btn btn-success bg-success">Add To Card</a>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="card" style="width: 18rem;">
+    <img src="https://img.freepik.com/premium-photo/expressive-young-boy-posing_99433-5466.jpg?w=996" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title">shirt clothes</h5>
+      <p class="card-text">Some quick example </p>
+      <p>$150.00</p>
+      <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half"></i><br><br>
+      <button type="button" class="btn btn-dark" data-bs-toggle="modal" data-bs-target="#staticBackdrop33">
+        Add to Card
+      </button>
+      
+      <div class="modal fade" id="staticBackdrop33" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title" id="staticBackdropLabel">Boy's fashion Clothes</h5>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <img src="https://img.freepik.com/premium-photo/expressive-young-boy-posing_99433-5466.jpg?w=996" class="card-img-top" alt="...">
+      
+              <br>
+              <br>
+              <h5 class="card-title">shirt clothes</h5>
+      <p class="card-text">Some quick example </p>
+      <p>$150.00</p>
+              <br>
+              <a href="" class="btn btn-success bg-success">Add To Card</a>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card" style="width: 18rem;">
+    <img src="https://img.freepik.com/free-photo/front-view-cute-boy-white-t-shirt-yellow-shorts-riding-green-skateboard-blue-space_179666-980.jpg?w=996&t=st=1691430751~exp=1691431351~hmac=7bd1f717a4a666de3feac6ac358c09f1b7ef0504b0e24114bb8c52dbc562e2d5" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title">T-shirt clothes</h5>
+      <p class="card-text">Some quick example </p>
+      <p>$250.00</p>
+      <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half"></i><br><br>
+      <button type="button" class="btn btn-dark" data-bs-toggle="modal" data-bs-target="#staticBackdrop34">
+        Add to Card
+      </button>
+      
+      <div class="modal fade" id="staticBackdrop34" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title" id="staticBackdropLabel">Boy's fashion Clothes</h5>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <img src="https://img.freepik.com/free-photo/front-view-cute-boy-white-t-shirt-yellow-shorts-riding-green-skateboard-blue-space_179666-980.jpg?w=996&t=st=1691430751~exp=1691431351~hmac=7bd1f717a4a666de3feac6ac358c09f1b7ef0504b0e24114bb8c52dbc562e2d5" class="card-img-top" alt="...">
+      
+              <br>
+              <br>
+              <h5 class="card-title">T-shirt clothes</h5>
+      <p class="card-text">Some quick example </p>
+      <p>$250.00</p>
+              <br>
+              <a href="" class="btn btn-success bg-success">Add To Card</a>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+
+<br>
+<br>
+
+
+<!-- Smart Watch  -->
+<!-- <div class="container"> -->
+<div  >
+  <img src="/images/banner3.jpg" style="width: 100%;" class="img3">
+</div>
+</div>
+<br>
+
+<div id="smartwatch">
+  <h1 class="product">Men Watch</h1><br>
+
+<div class="caraCard" style="gap: 20px;">
+<div class="card" style="width: 18rem;">
+  <img src="https://img.freepik.com/free-photo/new-smartwatch-balancing-with-hand_23-2150296477.jpg?w=740&t=st=1691477126~exp=1691477726~hmac=5d57c76248318cc4a1e74939b11459c314807cd0594816aeb34b9ea8bb7ea91e" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Smart watch</h5>
+    <p>$200.00</p>
+    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half"></i><br><br>
+    <button type="button" class="btn btn-dark" data-bs-toggle="modal" data-bs-target="#staticBackdrop41">
+      Add to Card
+    </button>
+    
+    <div class="modal fade" id="staticBackdrop41" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="staticBackdropLabel">Men fashion Smart Watch</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <img src="https://img.freepik.com/free-photo/new-smartwatch-balancing-with-hand_23-2150296477.jpg?w=740&t=st=1691477126~exp=1691477726~hmac=5d57c76248318cc4a1e74939b11459c314807cd0594816aeb34b9ea8bb7ea91e" class="card-img-top" alt="...">
+    
+            <br>
+            <br>
+            <h5 class="card-title">Smart watch</h5>
+            <p class="card-text">Some quick example </p>
+            <p>$200.00</p>
+            <br>
+            <a href="" class="btn btn-success bg-success">Add To Card</a>
+    
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="card" style="width: 18rem;">
+  <img src="https://img.freepik.com/free-photo/high-angle-athletic-woman-fixing-her-smartwatch_23-2148781792.jpg?w=996&t=st=1691477470~exp=1691478070~hmac=856b5dc2549c8d5a354f8cebb6be957c498219031c8799a3c9469913cf3db631" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Smart Watch</h5>
+    <p>$350.00</p>
+    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half"></i><br><br>
+    <button type="button" class="btn btn-dark" data-bs-toggle="modal" data-bs-target="#staticBackdrop42">
+      Add to Card
+    </button>
+    
+    <div class="modal fade" id="staticBackdrop42" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="staticBackdropLabel">Men fashion Smart Watch</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <img src="https://img.freepik.com/free-photo/high-angle-athletic-woman-fixing-her-smartwatch_23-2148781792.jpg?w=996&t=st=1691477470~exp=1691478070~hmac=856b5dc2549c8d5a354f8cebb6be957c498219031c8799a3c9469913cf3db631" class="card-img-top" alt="...">
+    
+            <br>
+            <br>
+            <h5 class="card-title">Smart watch</h5>
+            <p class="card-text">Some quick example </p>
+            <p>$350.00</p>
+            <br>
+            <a href="" class="btn btn-success bg-success">Add To Card</a>
+    
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="card" style="width: 18rem;">
+  <img src="https://img.freepik.com/free-photo/smartwatch-futuristic-technology-woman-using-virtual-screen_53876-124639.jpg?w=996&t=st=1691477398~exp=1691477998~hmac=620694cb571fa884473e6db3844e571edcc0f2abe276b01d773133a7d9b94314" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Smart Watch</h5>
+    <p>$150.00</p>
+    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half"></i><br><br>
+    <button type="button" class="btn btn-dark" data-bs-toggle="modal" data-bs-target="#staticBackdrop43">
+      Add to Card
+    </button>
+    
+    <div class="modal fade" id="staticBackdrop43" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="staticBackdropLabel">Men fashion Smart Watch</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <img src="https://img.freepik.com/free-photo/smartwatch-futuristic-technology-woman-using-virtual-screen_53876-124639.jpg?w=996&t=st=1691477398~exp=1691477998~hmac=620694cb571fa884473e6db3844e571edcc0f2abe276b01d773133a7d9b94314" class="card-img-top" alt="...">
+    
+            <br>
+            <br>
+            <h5 class="card-title">Smart watch</h5>
+            <p class="card-text">Some quick example </p>
+            <p>$150.00</p>
+            <br>
+            <a href="" class="btn btn-success bg-success">Add To Card</a>
+    
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="card" style="width: 18rem;">
+  <img src="https://img.freepik.com/free-vector/smart-watch-realistic-image-black_1284-11873.jpg?w=740&t=st=1691476991~exp=1691477591~hmac=55f845f8fd6d0a53e1995a294ce95fc4e15738f407e76a765dd656ba1b667f17" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Smart watch</h5>
+    <p>$250.00</p>
+    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><br><br>
+    <button type="button" class="btn btn-dark" data-bs-toggle="modal" data-bs-target="#staticBackdrop44">
+      Add to Card
+    </button>
+    
+    <div class="modal fade" id="staticBackdrop44" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="staticBackdropLabel">Men fashion Smart Watch</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <img src="https://img.freepik.com/free-vector/smart-watch-realistic-image-black_1284-11873.jpg?w=740&t=st=1691476991~exp=1691477591~hmac=55f845f8fd6d0a53e1995a294ce95fc4e15738f407e76a765dd656ba1b667f17" class="card-img-top" alt="...">
+    
+            <br>
+            <br>
+            <h5 class="card-title">Smart watch</h5>
+            <p class="card-text">Some quick example </p>
+            <p>$250.00</p>
+            <br>
+            <a href="" class="btn btn-success bg-success">Add To Card</a>
+    
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+</div>
+<br>
+<br>
+
+<!-- footer Section  -->
+
+<div class="footer bg-dark text-light p-5">
+    <div>
+    <a style="font-size: 30px;"><span style="color: crimson; font-size: 40px;">E</span>-commerce</a><br>
+    <i class="fa-brands fa-linkedin" style="margin-right: 20px; color: white; font-size: 23px;"></i>
+    <i class="fa-brands fa-facebook" style="margin-right: 20px; color: white; font-size: 23px;"></i>
+    <i class="fa-brands fa-twitter"style="color: white; font-size: 23px;"></i>
+    </div>
+    <div>
+        <h1>Shoping Product</h1>
+        <p>Men Product</p>
+        <p>Women Product</p>
+        <p>Boy's Product</p>
+    </div>
+    <div>
+        <h1>Shoping Product</h1>
+        <p>Men Product</p>
+        <p>Women Product</p>
+        <p>Boy's Product</p>
+    </div>
+    <div>
+      <h1 id="contect">Contect Us</h1>
+      <p><i class="fa-solid fa-location-dot" style="color: white;"></i> : New Ashok Nagar<br> New Delhi (India)</p>
+      <p>Pin : 110096</p>
+    <i class="fa-brands fa-amazon" style="margin-right: 20px; color: white; font-size: 23px;"></i>
+    <i class="fa-brands fa-facebook" style="margin-right: 20px; color: white; font-size: 23px;"></i>
+    <i class="fa-brands fa-shopify"style="color: white; font-size: 23px;"></i>
+  </div>
+   
+</div>
+
+
+    <script src="/bootstrap-5.0.2-dist/js/bootstrap.min.js"></script>
+</body>
+</html>
